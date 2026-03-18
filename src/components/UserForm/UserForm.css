@@ -1,0 +1,43 @@
+.user-form-container {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.user-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.user-form input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.user-form input:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+.display-data {
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.display-data ul {
+  list-style: none;
+  padding: 0;
+}
+
+.display-data li {
+  padding: 5px 0;
+  font-size: 16px;
+}
